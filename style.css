@@ -1,0 +1,95 @@
+
+*{ margin:0;
+padding:0;}
+
+body{background-color: rgb(131, 131, 209);
+font-family: 'Times New Roman', Times, serif;}
+
+.first{ max-width: 1000px;
+    background-color: rgb(209, 155, 90); margin: 0 auto;
+    padding: 20px;
+    height: 180px;;
+}
+
+
+.img{ height: 120px;
+    width: 200spx;
+border: 3px solid white;
+border-radius:50%;
+float:left;}
+.second{float:left;
+padding: 30px; }
+
+h1,h2,h3,h4,h5,h6{color: rgb(185, 66, 160);}
+
+.contact{ float:right; padding:20px;}
+
+
+
+.contact a{  text-decoration: none;
+color:brown;}
+.contact a:hover{ text-decoration: underline;
+color:blueviolet;}
+
+
+.clear{ clear: both;}
+hr{ border: solid black 3px;
+    width:100%;
+margin:28px auto;
+border-bottom: none;
+}
+
+
+.personal{
+    padding: 20px;
+}
+.Information{ float:left; width: 30%; }
+.Infor{float:right;
+width:70%; }
+
+
+.A{border:solid black 1px;
+border-bottom: none;
+width: 100%; 
+margin:20px auto; }
+
+
+work{ }
+.B{ float:left;
+width30%;}
+.C{ float: right;
+width:70%;}
+
+
+
+.left-bar{ float:left;
+width:30%;}
+
+
+.Right-bar{ float:right;
+width: 70%;}
+
+
+.div1{ width:35%;
+float:left;}
+.div2{ width:35%;
+float:left;}
+
+
+.black{ background-color: rgb(85, 31, 31);
+text-align: center;}
+
+
+
+.black a{ color:blueviolet;
+text-decoration: none;
+margin:20px;}
+
+
+
+.black p{ color:aqua;
+margin-top: 20px;}
+
+
+.black a:hover{ text-decoration: underline;
+color:brown; background-color: blue;}
